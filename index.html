@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Intuición Digital | Innovación Tecnológica</title>
+</head>
+<body>
+
+    <header class="head">
+        <div class="logo">
+            <a href="#inicio">INTUICIÓN DIGITAL</a>
+        </div>
+        <nav class="navbar">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="audio-control">
+            <i id="audio-icon" class="fas fa-volume-up"></i>
+            <audio id="myAudio" src="tu-audio.mp3"></audio> 
+        </div>
+    </header>
+
+    <img src="IDK.jpg" alt="Fondo futurista" id="video_background">
+
+    <section id="inicio" class="content header">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h2>Innovación Digital</h2>
+                <p>Soluciones tecnológicas NEXT-GEN</p>
+                <a href="#servicios" class="btn">Explorar</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="content sau">
+        <h2 class="title">Nuestros Servicios</h2>
+        <div class="box-container">
+            <div class="box">
+                <i class="fab fa-angular"></i>
+                <h3>Desarrollo Web</h3>
+                <p>Creación de sitios optimizados</p>
+            </div>
+            <div class="box">
+                <i class="fab fa-apple"></i>
+                <h3>Aplicaciones</h3>
+                <p>Desarrollo de apps personalizadas</p>
+            </div>
+            <div class="box">
+                <i class="fab fa-android"></i>
+                <h3>Automatización</h3>
+                <p>Implementación de IA y bots</p>
+            </div>
+            <div class="box box-highlight">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Cyberseguridad</h3>
+                <p>Protección de datos y sistemas</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="content about">
+        <h2 class="title">Nosotros</h2>
+        <p>Somos una empresa dedicada a la innovación digital y transformación tecnológica.</p>
+    </section>
+
+    <section id="contacto" class="content contacto">
+        <h2 class="title">Contacto</h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <p><i class="fas fa-phone-alt"></i> Teléfono: 1123099491</p>
+                <p><i class="fas fa-envelope"></i> Email: info@intuiciondigital.com</p>
+            </div>
+            <div class="map-container">
+                <img src="img/mapa.png" alt="Ubicación" class="map-img">
+            </div>
+        </div>
+    </section>
+
+    <footer class="final-footer">
+        <p>Powered by<span class="highlight">Katia Araceli Rivero</span></p>
+    </footer>
+
+    <script>
+        const audio = document.getElementById('myAudio');
+        const audioIcon = document.getElementById('audio-icon');
+        audioIcon.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.play();
+                audioIcon.classList.replace('fa-volume-up', 'fa-volume-mute');
+            } else {
+                audio.pause();
+                audioIcon.classList.replace('fa-volume-mute', 'fa-volume-up');
+            }
+        });
+    </script>
+</body>
+</html>
