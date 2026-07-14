@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Librería de iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <title>Intuición Digital | Innovación Tecnológica</title>
@@ -15,79 +16,114 @@
         </div>
         <nav class="navbar">
             <a href="#inicio">Inicio</a>
-            <a href="#nosotros">Nosotros</a>
             <a href="#servicios">Servicios</a>
+            <a href="#Productos">Productos</a>
+            <a href="#Laboratorio">Laboratorio</a>
             <a href="#contacto">Contacto</a>
         </nav>
         <div class="audio-control">
-            <i id="audio-icon" class="fas fa-volume-up"></i>
-            <audio id="myAudio" src="tu-audio.mp3"></audio> 
+            <i id="audio-icon" class="fas fa-volume-up"></i> 
+            <audio id="myAudio" src="musica.mp3"></audio>
         </div>
     </header>
 
     <img src="IDK.jpg" alt="Fondo futurista" id="video_background">
 
+    <!-- Sección Inicio -->
     <section id="inicio" class="content header">
         <div class="hero-container">
             <div class="hero-text">
-                <h2>Innovación Digital</h2>
-                <p>Soluciones tecnológicas NEXT-GEN</p>
+                <h2>Conectamos personas & tecnología</h2>
                 <a href="#servicios" class="btn">Explorar</a>
             </div>
         </div>
     </section>
 
+
     <section id="servicios" class="content sau">
-        <h2 class="title">Nuestros Servicios</h2>
+        <h2>Contamos con una red de profesionales de las distintas áreas de IT para brindarte la mejor solución</h2>
         <div class="box-container">
             <div class="box">
                 <i class="fab fa-angular"></i>
                 <h3>Desarrollo Web</h3>
-                <p>Creación de sitios optimizados</p>
+                <p>Diseñamos tu marca. Sitios claros y funcionales para comunicar lo que hacés.</p>
             </div>
             <div class="box">
                 <i class="fab fa-apple"></i>
                 <h3>Aplicaciones</h3>
-                <p>Desarrollo de apps personalizadas</p>
+                <p>Gestión administrativa automatizada, EduTech y experiencias inmersivas.</p>
             </div>
             <div class="box">
                 <i class="fab fa-android"></i>
                 <h3>Automatización</h3>
-                <p>Implementación de IA y bots</p>
+                <p>Diseño de soluciones, procesos y organización de información (APIs, Chatbots).</p>
             </div>
             <div class="box box-highlight">
                 <i class="fas fa-shield-alt"></i>
                 <h3>Cyberseguridad</h3>
-                <p>Protección de datos y sistemas</p>
+                <p>Detección de vulnerabilidades, seguridad de datos y protección de sistemas.</p>
             </div>
         </div>
     </section>
 
-    <section id="nosotros" class="content about">
-        <h2 class="title">Nosotros</h2>
-        <p>Somos una empresa dedicada a la innovación digital y transformación tecnológica.</p>
-    </section>
 
-    <section id="contacto" class="content contacto">
-        <h2 class="title">Contacto</h2>
-        <div class="contact-wrapper">
-            <div class="contact-info">
-                <p><i class="fas fa-phone-alt"></i> Teléfono: 1123099491</p>
-                <p><i class="fas fa-envelope"></i> Email: info@intuiciondigital.com</p>
-            </div>
-            <div class="map-container">
-                <img src="img/mapa.png" alt="Ubicación" class="map-img">
-            </div>
+
+<section id="Productos" class="content about">
+    <h2 class="title">Productos</h2>
+    <p></p>
+    
+    <div class="producto-flotante">
+        <img src="miturno3.png" alt="Agenda Mi Turno">
+    </div>
+
+    <h3>Mi Turno</h3>
+    <p>Gestión de turnos simple para profesionales</p>
+    
+ 
+    <a href="https://miturno-gamma.vercel.app/" class="btn-probar" target="_blank" rel="noopener noreferrer">
+        Ver demo ↗
+    </a>
+</section>
+
+   
+
+<section id="Laboratorio" class="content about">
+    <h2 class="title">Laboratorio</h2>
+    
+    <div class="producto-flotante">
+       
+        <img src="Imgen final del juego.png" alt="Taller de Videojuegos">
+    </div>
+
+    <h3>¡GOLAZO!</h3>
+    <p>Taller de creación de videojuegos donde aprendemos construyendo.</p>
+    <p>Metodología basada en el aprendizaje por construcción de Seymour Papert.</p>
+
+    
+    
+    <a href="#" class="btn-probar">En desarrollo</a>
+</section>
+
+  
+    <section id="contacto" class="content about">
+        <h2>Contacto</h2>
+        <div class="redes-container">
+           <a href="https://wa.me/5491127157649" target="_blank" class="icon-wa"><i class="fab fa-whatsapp"></i></a>
+            <a href="INSTAGRAM/ENDESARROLLO" target="_blank" class="icon-ig"><i class="fab fa-instagram"></i></a>
+            <a href="YOUTUBE/ENDESARROLLO" target="_blank" class="icon-yt"><i class="fab fa-youtube"></i></a>
+            <a href="https://linkedin.com/in/katia-araceli-rivero-a444b2257/" target="_blank" class="icon-in"><i class="fab fa-linkedin"></i></a>
+    </div>
         </div>
     </section>
 
     <footer class="final-footer">
-        <p>Powered by<span class="highlight">Katia Araceli Rivero</span></p>
+        <p>Powered by <span class="highlight">Katia Araceli Rivero</span></p>
     </footer>
 
     <script>
         const audio = document.getElementById('myAudio');
         const audioIcon = document.getElementById('audio-icon');
+        
         audioIcon.addEventListener('click', () => {
             if (audio.paused) {
                 audio.play();
