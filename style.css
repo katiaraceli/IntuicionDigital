@@ -13,18 +13,28 @@ body {
     overflow-x: hidden;
 }
 
-/* Fondo que no se corta */
 #video_background {
+
     position: fixed;
+
     top: 0;
+
     left: 0;
+
     width: 100%;
+
     height: 100vh;
-    object-fit: cover; 
-    object-position: center top; 
+
+    object-fit: cover;
+
+    object-position: center top;
+
     z-index: -1;
-    filter: brightness(0.5); 
+
+    filter: brightness(0.5);
+
 }
+
 
 /* Header y Navegación */
 .head {
@@ -181,4 +191,218 @@ body {
 .map-img:hover {
     border-color: #a04ef6;
     box-shadow: 0 0 30px rgba(160, 78, 246, 0.4);
+}
+
+/* ==========================================
+   MEDIA QUERIES (AJUSTE MÓVIL Y TABLET)
+   ========================================== */
+
+/* Tablets y Laptops pequeñas (menos de 992px) */
+@media (max-width: 992px) {
+    .head {
+        padding: 15px 5%;
+    }
+    
+    .logo a {
+        font-size: 18px;
+    }
+
+    .content {
+        padding: 80px 5%; /* Un poco menos de aire a los costados */
+    }
+}
+
+/* Celulares (menos de 768px) */
+@media (max-width: 768px) {
+    .head {
+        flex-direction: column; /* Logo arriba, menú abajo */
+        padding: 10px;
+        text-align: center;
+    }
+
+    .navbar {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap; /* Para que los links no se corten */
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar a {
+        margin-left: 0; /* Quitamos el margen izquierdo del desktop */
+        margin: 0 5px;
+        font-size: 12px;
+    }
+
+    /* Ajuste para que el texto no tape el fondo */
+    .hero-container {
+        justify-content: flex-end; /* texto hacia abajo */
+        padding-bottom: 40px;
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+
+    .hero-text p {
+        font-size: 0.9rem;
+    }
+
+    /* Cajas de servicios una debajo de la otra */
+    .box-container {
+        grid-template-columns: 1fr; /* Una sola columna */
+        padding: 0 10px;
+    }
+
+    .box, .box-highlight {
+        padding: 30px 20px;
+    }
+
+    /* Ajuste sección Contacto */
+    .contact-info p {
+        font-size: 1rem;
+    }
+
+    .map-img {
+        width: 100%; /* El mapa ocupa todo el ancho disponible */
+    }
+}
+
+/* Celulares muy pequeños (menos de 480px) */
+@media (max-width: 480px) {
+    .logo a {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+    }
+
+    .btn {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+}
+
+#servicios {
+    border-top: 1px solid rgba(160, 78, 246, 0.5); /* Una línea violeta muy fina */
+    background-color: #000000;
+}
+
+#Productos {
+    /* El valor 'none' quita cualquier imagen de fondo si la tuviera heredada */
+    background-image: none !important; 
+    
+    /*  violeta sólido  */
+    background-color: #551a8b; 
+    
+    /* Aseguramos que la sección tenga altura suficiente */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Asegurá que el contenedor principal de la tarjeta sea transparente */
+.producto-card {
+    background-color: transparent; /*  */
+    padding: 0;                    /* Quitá el padding para que la imagen ocupe todo */
+    border: none;
+}
+
+/* Hacé que la imagen se ajuste perfectamente */
+.producto-card img {
+    display: block;
+    width: 100%;    /* O el porcentaje que definas */
+    height: auto;
+    /* Opcional: Añadí una sombra sutil propia de la imagen para que resalte */
+    filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.3));
+}
+/* Asegurar que el contenedor sea transparente */
+
+/* Ajustar el contenedor para que no se expanda tanto */
+.producto-flotante {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+    max-width: 300px; /* Tamaño similar a tus tarjetas de servicios */
+}
+
+/* Ajustar la imagen  de la tarjeta */
+.producto-flotante img {
+    width: 100%;      /* Ocupa el ancho del contenedor */
+    height: auto;
+    background-color: transparent !important;
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.3)); /* Sombra más suave */
+    border-radius: 12px; /* Un poco de redondeo para look de tarjeta */
+}
+
+/* Estilo del botón con fondo blanco y letra negra */
+.btn-probar {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #ffffff; 
+    color: #000000;            /* */
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-probar:hover {
+    background-color: #e0e0e0; /* Cambio suave al pasar el mouse */
+}
+
+#Laboratorio {
+    background-color: #1c1c1c; /* Un gris muy oscuro, casi grafito */
+    border-top: 3px solid #555555; /* Un gris medio para el acento */
+    text-align: center;
+    padding: 100px 10%;
+}
+
+/* Para que el texto resalte sobre el gris */
+#Laboratorio h2 {
+    color: #e0e0e0; /* Un gris claro para el título */
+}
+
+#contacto {
+    background-color: #d6d307; /* Fondo negro sólido para tapar el dibujo */
+    padding: 100px 10%;
+    position: relative;
+    z-index: 10;
+    
+}
+.redes-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+.redes-container a {
+    font-size: 2.5rem; /* Tamaño de icono  */
+    width: 80px;      /* Tamaño del círculo */
+    height: 80px;
+    background-color: #000000; /* Fondo negro */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+}
+
+
+/* Colores originales */
+.icon-wa { color: #25D366; } 
+.icon-ig { color: #E1306C; } 
+.icon-yt { color: #FF0000; } 
+.icon-in { color: #0077B5; } 
+
+.redes-container a:hover {
+    transform: scale(1.2);
+    filter: brightness(1.2);
 }
